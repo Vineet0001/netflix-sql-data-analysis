@@ -1,0 +1,18 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# MySQL files
+*.sql.bak
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python files
+__pycache__/
+*.pyc
